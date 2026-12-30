@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0F172A,100:0284C7&height=220&section=header&text=Alfin%20Rizqi%20Maulana&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Founder%20of%20FinCloud%20%E2%80%A2%20Cloud%20%26%20Payment%20Infrastructure%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Alfin Rizqi Maulana - Founder of FinCloud" />
+  <img src="./header.svg" width="100%" alt="Alfin Rizqi Maulana - Founder of FinCloud" />
 </div>
 
 <div align="center">
@@ -72,6 +72,8 @@ My work focuses on designing lean, zero-bloat backend architectures with strict 
 
 ---
 
+---
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0F172A,100:0B1120&height=90&section=footer" width="100%" alt="Footer" />
+  <sub><strong>Alfin Rizqi Maulana</strong> · Founder of <a href="https://fincloud.my.id">FinCloud</a></sub>
 </div>
