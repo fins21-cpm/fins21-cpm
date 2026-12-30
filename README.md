@@ -37,4 +37,4 @@ Hi, I'm **Alfin Rizqi Maulana**, the founder and core developer behind **FinClou
 
 ## Platform
 
-- **FinCloud:** [FinCloud](https://domain-fincloud-kamu.com)
+- **FinCloud:** [FinCloud](https://fincloud.my.id)
